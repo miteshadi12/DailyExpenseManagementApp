@@ -1,0 +1,16 @@
+# Android Studio and local machine state
+.idea/
+.DS_Store
+local.properties
+*.iml
+
+# Gradle and Kotlin build state
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Android tooling output
+captures/
+.externalNativeBuild/
+.cxx/
